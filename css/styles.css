@@ -1,0 +1,61 @@
+body{
+    font-family: 'Markazi Text', serif;
+    background-color: #EDEFEE;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+h1{
+    font-size: 3rem;
+}
+
+h2{
+    font-size: 2rem;
+}
+
+header > img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width:500px;
+    width: 100%;
+}
+
+nav ul{
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li{
+    display: inline-block;
+}
+
+section{
+    display: flex;
+    gap: 1rem;
+}
+
+@media (max-width: 550px) {
+    section {
+        flex-direction: column;
+    }
+}
+
+article{
+    flex: 1;
+}
+
+footer{
+    display: flex;
+    margin-top: 1rem;
+}
+
+footer div{
+    flex: 5;
+}
+
+footer img{
+    height: 80px;
+}
